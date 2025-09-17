@@ -1,0 +1,36 @@
+.iconContainer {
+    cursor: pointer;
+    width: auto;
+    /* ✅ que solo ocupe el espacio del icono */
+    height: auto;
+    position: relative;
+}
+
+.icon {
+    font-size: 2rem;
+    /* Ajusta el tamaño del icono */
+    text-align: center;
+    line-height: 1;
+}
+
+.tooltip {
+    visibility: hidden;
+    opacity: 0;
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: black;
+    color: white;
+    padding: 5px;
+    border-radius: 4px;
+    text-align: center;
+    white-space: nowrap;
+    transition: opacity 0.3s ease, visibility 0s 0.3s;
+}
+
+.iconContainer:hover .tooltip {
+    visibility: visible;
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}

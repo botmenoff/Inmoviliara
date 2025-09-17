@@ -1,0 +1,31 @@
+.noPisosContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.noPisosContainer:hover {
+    transform: translateY(-5px);
+}
+
+.noPisosIcon {
+    font-size: 100px;
+    color: #0070f3;
+    margin-bottom: 10px;
+}
+
+.noPisosContainer h2 {
+    font-size: 3rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.noPisosContainer p {
+    font-size: 2rem;
+    color: #666;
+    margin-bottom: 16px;
+}

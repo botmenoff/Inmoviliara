@@ -1,0 +1,48 @@
+.primaryButton {
+    display: flex; /* Organiza los elementos en fila */
+    align-items: center; /* Centra verticalmente */
+    justify-content: center; /* Centra horizontalmente */
+    gap: 8px; /* Espacio entre el icono y el texto */
+    border-radius: 16px;
+    padding: 1px; /* Ajusta el padding para una mejor apariencia */
+    font-size: 1.2rem;
+    background-color: white;
+    border: 1px solid black;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out, transform 0.1s;
+    width: 100%;
+}
+
+/* Aplica hover correctamente */
+.primaryButton:hover {
+    background-color: rgb(109, 109, 122);
+    color: white;
+}
+
+/* Efecto de clic */
+.primaryButton:active {
+    transform: scale(0.95);
+}
+
+/* Asegura que la imagen no sea más grande de lo necesario */
+.image {
+    width: 20px;
+    height: 20px;
+}
+
+.disabled {
+    background-color: #e0e0e0; /* Color de fondo apagado */
+    color: #a0a0a0; /* Texto más tenue */
+    border: 1px solid #c0c0c0; /* Borde más claro */
+    cursor: not-allowed; /* Cursor de no permitido */
+    opacity: 0.6; /* Hace que parezca deshabilitado */
+    transform: none; /* Evita la animación de escala */
+}
+
+/* Evita efectos de hover y active en botones deshabilitados */
+.disabled:hover,
+.disabled:active {
+    background-color: #e0e0e0;
+    color: #a0a0a0;
+    transform: none;
+}

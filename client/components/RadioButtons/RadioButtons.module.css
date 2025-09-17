@@ -1,0 +1,81 @@
+/* Contenedor principal */
+/* Contenedor principal */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    /* Asegura que el contenedor ocupe toda la altura de la pantalla */
+    margin: 0 auto;
+    /* Centra el contenedor horizontalmente */
+}
+
+
+/* Estilo para la parte del selector (los botones y el número) */
+.selector {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+/* Estilo para el texto a la izquierda */
+.label {
+    font-size: 25px;
+    margin-right: 10px;
+    /* Espacio entre el texto y los botones */
+    color: #333;
+    flex: 1;
+    /* Toma el 1/3 del espacio disponible */
+}
+
+/* Estilo para los botones de la derecha */
+.rightSide {
+    display: flex;
+    /* Alinea los elementos en una fila */
+    align-items: center;
+    gap: 15px;
+    /* Espacio entre los botones y el número */
+}
+
+/* Estilo para los botones */
+.button {
+    font-size: 20px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    /* Hacer los botones redondos */
+    border: 1px solid #ccc;
+    cursor: pointer;
+    background-color: transparent;
+    /* Sin fondo */
+    transition: border-color 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Estilo para los botones al hacer hover */
+.button:hover {
+    border-color: #007bff;
+    /* Cambiar el borde cuando se hace hover */
+}
+
+/* Estilo para el número */
+.count {
+    font-size: 24px;
+    font-weight: bold;
+    min-width: 40px;
+    text-align: center;
+    margin: 0 10px;
+    /* Espacio entre el número y los botones */
+}
+
+/* Separador hr */
+.separator {
+    width: 100%;
+    border: 1px solid #ccc;
+    margin-top: 10px;
+}

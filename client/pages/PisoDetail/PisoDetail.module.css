@@ -1,0 +1,160 @@
+.main {
+    margin-left: 2%;
+    margin-right: 2%;
+    margin-top: 5%;
+    /* 50px es la altura de la navbar, ajusta según sea necesario */
+}
+
+.upperButtons {
+    display: flex;
+    gap: 12px;
+    /* espacio entre botones */
+    align-items: center;
+}
+
+.upperSection {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 6%;
+    /* Por si en móvil quieres que bajen */
+}
+
+.imageContainer {
+    cursor: pointer;
+    display: flex;
+    gap: 10px;
+    border-radius: 12px;
+    height: 400px;
+    /* Fija el alto de todo el bloque */
+}
+
+.bigPhoto {
+    flex: 2;
+    position: relative;
+    height: 100%;
+    /* Hace que tenga la misma altura que .photoContainer */
+    border-radius: 20px 0px 0px 20px;
+    overflow: hidden;
+}
+
+.photoContainer {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 12px;
+    /* pequeño espacio entre fotos pequeñas */
+    height: 100%;
+    /* igual altura que .bigPhoto */
+}
+
+.smallPhoto {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    /* rellena su celda */
+    overflow: hidden;
+}
+
+.photoContainer .smallPhoto:nth-child(2) {
+    border-radius: 0 20px 0px 0;
+    /* solo las esquinas derechas */
+}
+
+.photoContainer .smallPhoto:nth-child(4) {
+    border-radius: 0 0px 20px 0;
+    /* solo las esquinas derechas */
+}
+
+.priceText {
+    font-size: 29px;
+    margin: 0;
+}
+
+.metersHabText {
+    font-size: 25px;
+    margin: 0;
+}
+
+.descriptionText {
+    font-size: 25px;
+    margin: 0;
+}
+
+.descriptionTitle {
+    font-size: 30px;
+}
+
+.locationText {
+    font-size: 2rem;
+    margin-top: 2%;
+    margin-bottom: 0%;
+    font-weight: bold;
+}
+
+.mapLink {
+    color: #0070f3;
+    font-weight: 500;
+    margin-left: 12px;
+    cursor: pointer;
+    text-decoration: underline;
+    transition: color 0.3s ease;
+}
+
+.mapLink:hover {
+    color: #004ea2;
+}
+
+.pisoInfoContainer {
+    width: 90%;
+}
+
+.columns {
+    display: grid;
+    grid-template-columns: 1fr 0.5fr;
+}
+
+.servicesGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 16px;
+}
+
+.imageContainerInfo {
+    margin-top: 3%;
+    display: flex;
+    flex-direction: column;
+    /* apila una debajo de otra */
+    gap: 16px;
+    width: 100%;
+}
+
+.imageWrapperInfo {
+    position: relative;
+    width: 100%;
+    /* ocupa todo el ancho disponible del contenedor */
+    height: auto;
+    aspect-ratio: 4 / 3;
+    /* mantiene una proporción para la imagen */
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.showMoreButton {
+    margin-top: 1rem;
+    padding: 0.6rem 1.2rem;
+    background-color: #0070f3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+
+.showMoreButton:hover {
+    background-color: #005bb5;
+}

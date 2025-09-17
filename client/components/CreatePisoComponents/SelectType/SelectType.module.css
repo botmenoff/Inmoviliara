@@ -1,0 +1,53 @@
+/* SelectType.module.css */
+.container {
+    display: flex;
+    justify-content: center;
+    /* Centra horizontalmente */
+    align-items: center;
+    /* Centra verticalmente */
+    /* Asegura que el contenedor ocupe toda la altura de la pantalla */
+    width: 60%;
+}
+
+.subsectionsContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #fff;
+    margin: 10px 0;
+    width: 100%;
+}
+
+.title {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.textInput {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 8px;
+    transition: border-color 0.3s ease;
+}
+
+.textInput:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.error {
+    color: #ff0000;
+    font-size: 12px;
+    margin-top: 5px;
+    visibility: hidden;
+}
+
+.error.visible {
+    visibility: visible;
+}

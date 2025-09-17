@@ -1,0 +1,100 @@
+.modalWrapper {
+    position: sticky;
+    top: 150px;
+    right: 40px;
+    width: 100%;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    box-sizing: border-box;
+    margin: 2%;
+    border: 1px solid black;
+    height: fit-content;
+}
+
+.heading {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1.3rem;
+    box-sizing: border-box;
+}
+
+.expandedFields {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.input {
+    padding: 8px;
+    font-size: 1.3rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.phoneWrapper {
+    display: flex;
+    gap: 8px;
+}
+
+.select {
+    padding: 8px;
+    font-size: 1.3rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.phoneInput {
+    flex: 1;
+    padding: 8px;
+    font-size: 1.3rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.privacy {
+    font-size: 1.2rem;
+}
+
+.privacy a {
+    color: #0070f3;
+    text-decoration: underline;
+}
+
+.chatButton {
+    background-color: #0070f3;
+    color: white;
+    padding: 10px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.chatButton:hover {
+    background-color: #005dc1;
+}
+
+.phoneLink {
+    text-align: center;
+    color: #0070f3;
+    text-decoration: none;
+    font-size: 1.2rem;
+}

@@ -1,0 +1,45 @@
+services:
+  mongo:
+    image: mongo:7.0.12
+    ports:
+      - 27017:27017
+    volumes:
+      - mongo_data:/data/db
+    networks:
+      - mern-app
+
+  backend:
+    container_name: besthouse_server
+    build:
+      context: ./server
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    env_file: ./server/.env
+    ports:
+      - 5500:5500
+    volumes:
+      - /home/rgb-finques-repository/server/uploads:/app/uploads
+    networks:
+      - mern-app
+    depends_on:
+      - mongo
+
+  frontend:
+    container_name: besthouse_client
+    build:
+      context: ./client
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    ports:
+      - 3000:3000
+    networks:
+      - mern-app
+    depends_on:
+      - backend
+
+volumes:
+  mongo_data:
+
+networks:
+  mern-app:
+    driver: bridge

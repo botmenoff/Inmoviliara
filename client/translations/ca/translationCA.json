@@ -1,0 +1,131 @@
+{
+    "page": {
+        "homepage": {
+            "title": "On vols buscar el teu pis/casa?"
+        },
+        "crearPiso": {
+            "step2": {
+                "title": "Afegeix informació sobre l'espai",
+                "nombrePlaceholder": "Nom",
+                "descripcionPlaceholder": "Descripció",
+                "precioPlaceholder": "Preu",
+                "dormitoriosPlaceholder": "Dormitoris",
+                "lavabosPlaceholder": "Banys",
+                "metrosCuadradosPlaceholder": "Metres quadrats"
+            },
+            "step3": {
+                "title": "Afegeix informació sobre l'espai"
+            },
+            "step4": {
+                "title": "Puja les imatges que vulguis"
+            }
+        },
+        "pisoDetail": {
+            "favoritoTooltip": "Pis Favorit",
+            "eliminarTooltip": "Eliminar Pis",
+            "esconderTooltip": "Amagar Pis",
+            "mapa": "Veure en el mapa",
+            "title1": "Comentari de l'anunciant",
+            "title2": "Características bàsicas del pis",
+            "title3": "Imatges",
+            "masImagenes": "Mostra mes imatges",
+            "noPiso": "No s'ha pogut trobar el pis",
+            "mapaText": "Veure en el mapa",
+            "noPisos": "No hi ha pisos disponibles",
+            "noPisosText": "Explora altres filtres o recarrega la pàgina."
+        },
+        "showPiso": {
+            "contactButton": "Contactar",
+            "telefonoButton": "Veure telèfon"
+        }
+    },
+    "components": {
+        "services": {
+            "aire": "Aire condicionat",
+            "tv": "TV",
+            "galeria": "Galeria",
+            "cocina": "Cuina",
+            "calefaccion": "Calefacció",
+            "piscina": "Piscina",
+            "wifi": "Wifi",
+            "garaje": "Garatge",
+            "terraza": "Terrassa",
+            "balcon": "Balcó",
+            "jardin": "Jardí",
+            "terreno": "Terreny"
+        },
+        "uploadphotos": {
+            "text": "Arrossega almenys 5 imatges"
+        },
+        "compartitButton" :{
+            "tooltip": "Copiar al portapepers",
+            "toast": "Enllaç copiat!"
+        },
+        "modals": {
+            "iniciarSession": {
+                "title": "Iniciar sessió"
+            },
+            "registro": {
+                "title": "Registra't",
+                "usuarioPlaceholder": "Nom d'usuari",
+                "contrasenyaConfirmation": "Confirmar contrasenya",
+                "telefonoPlaceholder": "Número de telèfon",
+                "button": "Registra't"
+            },
+            "common": {
+                "emailPlaceholder": "Correu electrònic",
+                "contrasenyaPassword": "Contrasenya",
+                "aceptarTexto": "No tens compte?",
+                "confirm": "Confirmar"
+            },
+            "modificarPrecio": {
+                "title": "Modificar preu",
+                "inputPlaceholder": "Nou preu",
+                "errorValid": "Si us plau, introdueix un número vàlid",
+                "errorBigger": "El preu ha de ser més gran que zero",
+                "errorToken": "Has d'iniciar sessió per continuar"
+            },
+            "contactModal": {
+                "title": "Pregunta a l'anunciant",
+                "message": "Hola, m'interessa aquest immoble i m'agradaria fer una visita.\nSalut",
+                "emailPlaceholder": "El teu email",
+                "telefonoPlaceholder": "El teu telèfon",
+                "nomPlaceholder": "El teu nom",
+                "politica": "política de privacitat",
+                "aceptar": "Acceptar",
+                "button1": "Enviar email",
+                "button2": "Veure telèfon"
+            },
+            "modifyNameDescription": {
+                "title": "Modifica el nom o la descripció",
+                "inputName": "Nou nom",
+                "inputDescription": "Nova descripció"
+            }
+        },
+        "selectType": {
+            "title": "Ubicació",
+            "callePlaceholder": "Carrer",
+            "nPorteriaPlaceholder": "Número de porteria",
+            "infoText": "Escriu // si no hi ha número de casa",
+            "codipostalPlaceholder": "Codi postal",
+            "ciudadPlaceholder": "Ciutat"
+        },
+        "progresBar": {
+            "textoFinal": "Finalitzar",
+            "siguiente": "Següent",
+            "atras": "Enrere"
+        },
+        "navbar": {
+            "iniciarSession": "Iniciar sessió",
+            "cerrarSession": "Tancar sessió",
+            "crearPiso": "Crear pis",
+            "todos": "Tots",
+            "favoritos": "Favorits"
+        }
+    },
+    "general" : {
+        "barcelones": "Barcelonès",
+        "valles": "Vallès",
+        "emporda": "Empordà"
+    }
+}

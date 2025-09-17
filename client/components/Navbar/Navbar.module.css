@@ -1,0 +1,39 @@
+.navBar {
+    display: flex;
+    position: fixed; /* Fija la barra en la parte superior */
+    top: 0;
+    left: 0;
+    border: 2px solid rgb(4, 0, 255);
+    width: 100%;
+    z-index: 999; /* Asegúrate de que se quede encima de otros elementos */
+    padding: 5px;
+    background-color: rgb(255, 255, 255);
+    padding: 1%;
+}
+
+.image {
+    margin-left: 20px;
+}
+
+.pointer {
+    cursor: pointer;
+}
+
+.profileImage {
+    border-radius: 50px;
+    border: 1px solid black;
+}
+
+.buttonContainer {
+    display: flex;
+    align-items: flex-end; /* Centra los elementos verticalmente */
+    gap: 10px; /* Espacio entre los elementos */
+    margin-right: 2%; /* Espacio desde el borde derecho */
+    margin-left: auto;
+}
+
+.buttonContainer button,
+.buttonContainer .selector {
+    width: 200px; /* Mismo ancho para ambos elementos */
+    flex-shrink: 0; /* Evita que se reduzcan en tamaños pequeños */
+}

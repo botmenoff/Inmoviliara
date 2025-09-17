@@ -1,0 +1,131 @@
+{
+    "page": {
+        "homepage": {
+            "title": "¿Dónde quieres buscar tu piso/casa?"
+        },
+        "crearPiso": {
+            "step2": {
+                "title": "Añade información sobre el espacio",
+                "nombrePlaceholder": "Nombre",
+                "descripcionPlaceholder": "Descripción",
+                "precioPlaceholder": "Precio",
+                "dormitoriosPlaceholder": "Dormitorios",
+                "lavabosPlaceholder": "Baños",
+                "metrosCuadradosPlaceholder": "Metros cuadrados"
+            },
+            "step3": {
+                "title": "Añade información sobre el espacio"
+            },
+            "step4": {
+                "title": "Sube las imágenes que quieras"
+            }
+        },
+        "pisoDetail": {
+            "favoritoTooltip": "Piso Favorito",
+            "eliminarTooltip": "Eliminar Piso",
+            "esconderTooltip": "Ocultar Piso",
+            "mapa": "Ver en el mapa",
+            "title1": "Comentario del anunciante",
+            "title2": "Características básicas del piso",
+            "title3": "Imágenes",
+            "masImagenes": "Mostrar más imágenes",
+            "noPiso": "No se ha podido encontrar el piso",
+            "mapaText": "Ver en el mapa",
+            "noPisos": "No hay pisos disponibles",
+            "noPisosText": "Explora otros filtros o recarga la página."
+        },
+        "showPiso": {
+            "contactButton": "Contactar",
+            "telefonoButton": "Ver teléfono"
+        }
+    },
+    "components": {
+        "services": {
+            "aire": "Aire acondicionado",
+            "tv": "TV",
+            "galeria": "Galería",
+            "cocina": "Cocina",
+            "calefaccion": "Calefacción",
+            "piscina": "Piscina",
+            "wifi": "Wifi",
+            "garaje": "Garaje",
+            "terraza": "Terraza",
+            "balcon": "Balcón",
+            "jardin": "Jardín",
+            "terreno": "Terreno"
+        },
+        "compartitButton": {
+            "tooltip": "Copiar al portapapeles",
+            "toast": "¡Enlace copiado!"
+        },
+        "uploadphotos": {
+            "text": "Arrastra al menos 5 imágenes"
+        },
+        "modals": {
+            "iniciarSession": {
+                "title": "Iniciar sesión"
+            },
+            "registro": {
+                "title": "Regístrate",
+                "usuarioPlaceholder": "Nombre de usuario",
+                "contrasenyaConfirmation": "Confirmar Contraseña",
+                "telefonoPlaceholder": "Número de teléfono",
+                "button": "Regístrate"
+            },
+            "common": {
+                "emailPlaceholder": "Correo electrónico",
+                "contrasenyaPassword": "Contraseña",
+                "aceptarTexto": "¿No tienes cuenta?",
+                "confirm": "Confirmar"
+            },
+            "modificarPrecio": {
+                "title": "Modificar precio",
+                "inputPlaceholder": "Nuevo precio",
+                "errorValid": "Por favor, ingrese un número válido",
+                "errorBigger": "El precio debe ser mayor que cero",
+                "errorToken": "Debes iniciar sesión para continuar."
+            },
+            "contactModal": {
+                "title": "Pregunta al anunciante",
+                "message": "Hola, me interesa este inmueble y me gustaría hacer una visita.\nSaludos",
+                "emailPlaceholder": "Tu email",
+                "telefonoPlaceholder": "Tu teléfono",
+                "nomPlaceholder": "Tu nombre",
+                "politica": "política de privacidad",
+                "aceptar": "Aceptar",
+                "button1": "Enviar email",
+                "button2": "Ver teléfono"
+            },
+            "modifyNameDescription": {
+                "title": "Modifica el nombre o la descripcion",
+                "inputName": "Nuevo nombre",
+                "inputDescription": "Nueva Descripcion"
+            }
+        },
+        "selectType": {
+            "title": "Ubicación",
+            "callePlaceholder": "Calle",
+            "nPorteriaPlaceholder": "Número de portería",
+            "infoText": "Escribe // si no hay número de casa",
+            "codipostalPlaceholder": "Código postal",
+            "ciudadPlaceholder": "Ciudad"
+        },
+        "progresBar": {
+            "textoFinal": "Finalizar",
+            "siguiente": "Siguiente",
+            "atras": "Atrás"
+        },
+        "navbar": {
+            "iniciarSession": "Iniciar sesión",
+            "cerrarSession": "Cerrar sesión",
+            "crearPiso": "Crear Piso",
+            "todos": "Todos",
+            "favoritos": "Favoritos"
+        }
+    },
+    "general": {
+        "barcelones": "Barcelonés",
+        "valles": "Vallés",
+        "emporda": "Empordà"
+    }
+}

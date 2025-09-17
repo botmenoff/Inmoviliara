@@ -1,0 +1,86 @@
+.textContainer {
+    margin-left: 4%;
+    position: relative; /* Necesario para que los elementos posicionados absolutamente dentro de este div se alineen con su contenedor */
+    padding-bottom: 60px; /* Espacio para que no se solapen con los botones */
+}
+
+.pisoTitle {
+    font-size: 35px;
+    margin: 0;
+}
+
+.pisoPrice {
+    font-size: 25px;
+    margin: 0;
+}
+
+.extraInfo {
+    font-size: 20px;
+    margin: 0;
+}
+
+.pisoCard {
+    cursor: pointer;
+    margin-top: 5%;
+    margin-bottom: 2%;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: 1fr;
+}
+
+.description {
+    font-size: 20px;
+    margin-top: 1%;
+}
+
+.showMoreBtn {
+    font-size: 15px;
+    cursor: pointer;
+    background-color: transparent;
+    border: 2px solid blue;
+    color: blue;
+    padding: 10px 20px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.showMoreBtn:hover {
+    background-color: blue;
+    color: white;
+    border-color: blue;
+}
+
+.showMoreBtn:active {
+    background-color: blue;
+    border-color: #003f7f;
+}
+
+.showMoreBtn:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.buttonsContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 10px;
+    position: absolute; /* Posicionamos los botones de manera absoluta dentro de .textContainer */
+    bottom: 0; /* Los colocamos en la parte inferior */
+    left: 0; /* Alineamos los botones a la izquierda */
+    width: 100%; /* Aseguramos que el contenedor de los botones ocupe el ancho completo */
+    padding-bottom: 10px; /* Aseguramos que no queden pegados al borde */
+}
+
+.leftButtons {
+    display: flex;
+    gap: 10px;
+    width: 30%;
+}
+
+.rightButtons{
+    display: flex;
+    gap: 10px;
+}

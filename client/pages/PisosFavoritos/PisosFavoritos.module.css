@@ -1,0 +1,37 @@
+/* En stylePage.module.css */
+.TitleContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    background-color: #f9f9f9;
+    /* Fondo suave */
+    color: #333;
+    /* Color de texto */
+    font-family: 'Arial', sans-serif;
+    /* Fuente agradable */
+}
+
+.Title {
+    font-size: 2rem;
+    /* Tamaño de fuente ajustado */
+    font-weight: bold;
+    /* Fuente en negrita */
+    text-align: center;
+    background: blue;
+    /* Fondo en degradado */
+    color: transparent;
+    background-clip: text;
+    /* Aplicar el gradiente solo al texto */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    /* Sombra suave */
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.Title:hover {
+    transform: scale(1.05);
+    /* Efecto de hover */
+    opacity: 0.9;
+}

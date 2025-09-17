@@ -1,0 +1,9 @@
+# Node modules
+./server/node_modules/
+./client/node_modules/
+# Data
+data/
+# env
+./server/.env
+./client/.env/data
+/server/node_modules

@@ -1,0 +1,62 @@
+name: besthousesabadell
+services:
+  # MONGO    
+  mongo:
+      image: mongo:7.0.12
+      # Borrar en producción
+      ports:
+        - 27017:27017
+      # Esto permite que no se borre la BBDD cuando hago el docker compose up --build
+      volumes:
+        - mongo_data:/data/db
+      networks:
+        - mern-app 
+ 
+  # BACKEND
+  backend:
+    container_name: besthouse_server
+    build:
+      context: ./server
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    env_file: ./server/.env
+    volumes:
+      # Esto sirve para que cada vez que hagas un cambio en el sorce code se reinicie el container
+      - ./server:/app
+      # Usar los node_modules del contenedor no los locales
+      - /app/node_modules
+    ports:
+      - 5500:5500
+    networks:
+      - mern-app
+    # Espera a que el contenedor de mongo esté listo
+    depends_on:
+      - mongo
+
+  # FRONTEND
+  frontend:
+    container_name: besthouse_client
+    build:
+      context: ./client
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    volumes:
+      - ./client:/app:delegated
+      - /app/node_modules
+    ports:
+      - 3000:3000
+    networks:
+      - mern-app
+    # Permite no tener que reiniciar el container cada vez que se hace un cambio
+    environment:
+      - CHOKIDAR_USEPOLLING=true
+      - WATCHPACK_POLLING=true
+    depends_on:
+      - backend
+
+
+volumes:
+  mongo_data:
+networks:
+  mern-app:
+    driver: bridge

@@ -1,0 +1,119 @@
+.modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    border: 2px solid black;
+    width: 80%;
+    /* Usa un ancho relativo */
+    max-width: 400px;
+    /* Asegura que no se haga más grande que 400px */
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    position: relative;
+    /* Importante para posicionar correctamente el botón de cierre */
+}
+
+.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal h2 {
+    font-size: 45px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.modal input,
+.modal button {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+/* Overlay para difuminar el fondo detrás del modal */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    z-index: 999;
+}
+
+.background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    z-index: 999;
+}
+
+.text {
+    font-size: 18px;
+}
+
+.hilightText {
+    color: blue;
+    cursor: pointer;
+}
+
+.error {
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+    opacity: 0;
+    transform: translateY(-5px);
+    transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+    height: 0;
+    overflow: hidden;
+    display: block;
+    opacity: 0;
+    transform: translateY(-5px);
+    height: 0;
+    overflow: hidden;
+}
+
+.visible {
+    opacity: 1;
+    transform: translateY(0);
+    height: auto;
+}
+
+/* Contenedor del botón para evitar que se expanda */
+.closeButtonContainer {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: auto;
+}
+
+/* Botón de cierre */
+.closeButton {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #333;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.closeButton:hover {
+    color: #000;
+}
